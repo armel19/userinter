@@ -20,12 +20,12 @@ $prestataires = [
             .services
             { display: flex; justify-content: center; gap: 20px; margin: 20px 0; }
             .service-card { bacground: white; padding: 15px; border-radius: 10px; text-align: center;
-        width: 150px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.53);}
+        width: 150px; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.54);}
         .service-card img { width: 50px; height: 50px; margin-bottom: 10px; }
         .prestataires { display: flex; justify-content: center; gap: 20px; flex-wrap; }
-        .prestataire-card { background: white; padding: 15px; 
+        .prestataire-card { background: black; padding: 15px; 
         border-radius: 10px; width: 200p; text-align: center; 
-        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); margin-bottom: 20px; }
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); margin-bottom: 20px; }
         .prestataire-card h3 { margin: 10px 0 5px; }
         .prestataire-card p { margin: 5px 0; }
         .btn { background: #724caf69; color: white; padding: 8px 15px; border: none; border-radius: 5px; cursor: pointer; }
